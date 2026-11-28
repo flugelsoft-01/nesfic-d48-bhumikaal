@@ -1,0 +1,37 @@
+[
+  {
+    "chapter": 1,
+    "section": "Problem Understanding & Workflow",
+    "filename": "fig1_before_after_workflow.jpg",
+    "title": "BhumiKaal: From Manual Archival Tracing to Instant Time-Travel",
+    "prompt": "A high-impact 16:9 widescreen technological architectural infographic on a clean white and light-gray blueprint grid background illustrating BHUMIKAAL: FROM MANUAL ARCHIVAL TRACING TO INSTANT TIME-TRAVEL FOR ASSAM LAND RECORDS. The header features bold dark navy typography with subtitle Transforming Multi-Week Manual Record Tracing into Sub-Second Historical Reconstruction (NESFIC-D-48). Split into two contrasting side-by-side panels connected by a central transformation arrow: Left Panel (Amber and Rose accents) CURRENT MANUAL ARCHIVAL TRACING with vector icons of stacked paper Jamabandi registers, Chitha ledgers, folded 16-inch-to-1-mile cadastral maps, and metric badge Days to Weeks per Case | High Error Risk; Right Panel (Royal Blue, Cyan, and Emerald accents) PROPOSED BHUMIKAAL TIME MACHINE with vector icons of a digital 1968-2026 Time Scrubber, Bitemporal Event Ledger database, interactive vector Dag map, Chitha inspector, and metric badges < 3 Seconds Query | 100% Bigha-Katha-Lessa Conservation | Full Order Provenance. Clean 2D flat vector aesthetic, crisp borders, ultra-sharp typography."
+  },
+  {
+    "chapter": 2,
+    "section": "Proposed Solution & Key Features",
+    "filename": "fig2_batwara_evolution.jpg",
+    "title": "Spatial-Temporal Parcel Evolution & Area Conservation (Batwara)",
+    "prompt": "A structured 16:9 widescreen technological architectural infographic on a clean white and light-gray blueprint grid background illustrating SPATIAL-TEMPORAL PARCEL EVOLUTION & AREA CONSERVATION IN ASSAM LAND RECORDS. The header displays bold dark navy typography with subtitle Deterministic Dag Splitting, Patta Re-indexing & Bigha-Katha-Lessa (B-K-L) Conservation. Show a 3-stage horizontal progression with crisp vector cadastral parcel diagrams and connecting arrows: 1) Stage 1 (Amber/Orange): 1968 INITIAL SETTLEMENT - Single parcel Dag 104, Patta 21, 5B-0K-0L (Faringati), Pattadar Naren Chandra Medhi; 2) Stage 2 (Royal Blue/Cyan): 1986 BATWARA PARTITION - Parcel cleanly split into Dag 104/211 (3B-0K-0L, Patta 21) and Dag 104/212 (2B-0K-0L, New Patta 49) with badge 0 Lessa Drift · 100% Area Conserved; 3) Stage 3 (Emerald Green): 2002 SALE & RECLASSIFICATION - Dag 104/212 (2B-0K-0L, Patta 49) mutated to Anjana Bora (Deed 1842/1994) and reclassified to Basti. Clean 2D flat vector aesthetic, crisp borders, dark navy, royal blue, cyan, emerald green, and amber accents, ultra-sharp typography."
+  },
+  {
+    "chapter": 4,
+    "section": "Technology & Solution Architecture",
+    "filename": "fig3_bitemporal_architecture.jpg",
+    "title": "BhumiKaal Bitemporal System Architecture (NESFIC-D-48)",
+    "prompt": "A futuristic, ultra-clean 16:9 widescreen technological architectural infographic on a clean white and light-gray blueprint grid background illustrating BHUMIKAAL BITEMPORAL SYSTEM ARCHITECTURE (NESFIC-D-48). The header features bold dark navy typography with subtitle Read-Only Integration with Assam's Dharitree, Bhunaksha & e-Panjeeyan Ecosystem. Show a 4-column modular architecture pipeline from left to right with glowing data flow arrows: 1) AUTHORITATIVE SOURCES - Icons for Dharitree RoR, Bhunaksha Shapefiles, e-Panjeeyan Deeds, Legacy Jamabandi/Chitha Scans; 2) INGESTION & VERIFICATION - Read-Only ETL Adapters, OCR/NER Assist, and Human-in-the-Loop Circle Officer Verification Gate; 3) BITEMPORAL CORE ENGINE - Immutable Append-Only Event Ledger, PostGIS Spatial Temporal DB, Exact Bigha-Katha-Lessa Engine; 4) STAKEHOLDER VIEWS - Interactive Time-Travel Map, Then-vs-Now Diff, Dag Lineage Graph, Watermarked Indicative Export. Bottom full-width governance banner in amber and navy: AUTHORITATIVE SAFEGUARD: Zero Mutation of Live Dharitree Databases · Indicative Historical Reconstruction Watermark. Clean 2D flat vector aesthetic, crisp borders, ultra-sharp typography."
+  },
+  {
+    "chapter": 6,
+    "section": "Development Timeline & Milestones",
+    "filename": "fig4_pilot_gantt_roadmap.jpg",
+    "title": "24-Week Development & Revenue Circle Pilot Validation Roadmap",
+    "prompt": "A structured 16:9 widescreen technological project roadmap infographic on a clean white and light-gray blueprint grid background illustrating 24-WEEK DEVELOPMENT & REVENUE CIRCLE PILOT VALIDATION ROADMAP. The header displays bold dark navy typography with subtitle Phased Execution from Assam Domain Discovery to Departmental Validation Readiness. Show a crisp 4-phase horizontal Gantt timeline from Week 1 to Week 24 with milestone badges: Phase 1 (Weeks 1-4, Indigo): DISCOVERY & SCHEMA - Circle-level workflow study, Assam Chitha/Jamabandi canonical event schema sign-off; Phase 2 (Weeks 5-10, Royal Blue): BITEMPORAL ENGINE & ETL - PostGIS temporal database, Lessa conservation API, OCR staging pipeline; Phase 3 (Weeks 11-16, Cyan): GIS TIME-TRAVEL UI & RBAC - MapLibre/Vector cadastral map, Diff engine, Dag lineage, watermarked export; Phase 4 (Weeks 17-24, Emerald Green): PILOT DATA & UAT VALIDATION - 1-2 Pilot Villages onboarded, 30-50 real case benchmarks, Validation Ready at Week 20-24. Clean 2D flat vector aesthetic, crisp borders, dark navy, royal blue, cyan, emerald green, and gold accents, ultra-sharp typography."
+  },
+  {
+    "chapter": 7,
+    "section": "Data & Information Requirements",
+    "filename": "fig5_chitha_ocr_pipeline.jpg",
+    "title": "Legacy Assam Chitha & Jamabandi to Structured Bitemporal Event",
+    "prompt": "A comprehensive 16:9 widescreen technological data pipeline infographic on a clean white and light-gray blueprint grid background illustrating LEGACY ASSAM CHITHA & JAMABANDI TO STRUCTURED BITEMPORAL EVENT. The header displays bold dark navy typography with subtitle Transforming Scanned Chitha & Jamabandi Registers into Auditable Temporal Events. Show a 3-step left-to-right data transformation diagram: Left Card (Amber/Parchment): LEGACY CHITHA / JAMABANDI SCAN with highlighted fields Col 1-2 Dag No. (104), Col 3-4 Class & Area (Faringati, 5B-0K-0L), Col 5-7 Patta & Pattadar, Col 9-12 Mutation Order DIS/1986/044; Center Gate (Cyan/Navy): OCR + NER + HUMAN REVIEW with Assamese/English OCR extraction, Automated Lessa Check, and Lat Mandal / Circle Officer Approval Gate; Right Card (Emerald/Indigo): VERIFIED BITEMPORAL EVENT showing structured JSON Ledger card with effectiveDate 1986-03-22, type PARTITION_BATWARA, parent 104, children 104/211 (300L) & 104/212 (200L), Provenance Linked. Clean 2D flat vector aesthetic, crisp borders, ultra-sharp typography."
+  }
+]
