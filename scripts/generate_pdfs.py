@@ -296,7 +296,8 @@ def build_proposal_pdf():
     story.append(
         Paragraph(
             "Comprehensive Solution Proposal · Revenue & Disaster Management Department, Government of Assam<br/>"
-            "<b>Lead Applicant:</b> Kalyanjit Hatibaruah &nbsp;|&nbsp; <b>Organization:</b> Flugelsoft Labs",
+            "<b>Lead Applicant:</b> Kalyanjit Hatibaruah &nbsp;|&nbsp; <b>Organization:</b> Flugelsoft Labs<br/>"
+            "<b>Live Prototype URL:</b> <font color='#3730a3'>https://nesfic-d48-bhumikaal.pages.dev/</font>",
             styles["subtitle"],
         )
     )
@@ -384,7 +385,8 @@ def build_pow_pdf():
     story.append(
         Paragraph(
             "BhumiKaal: Land Record Time Machine (Historical View of Every Dag and Patta)<br/>"
-            "<b>Lead Applicant:</b> Kalyanjit Hatibaruah &nbsp;|&nbsp; <b>Organization:</b> Flugelsoft Labs",
+            "<b>Lead Applicant:</b> Kalyanjit Hatibaruah &nbsp;|&nbsp; <b>Organization:</b> Flugelsoft Labs<br/>"
+            "<b>Live Prototype URL:</b> <font color='#3730a3'>https://nesfic-d48-bhumikaal.pages.dev/</font>",
             styles["subtitle"],
         )
     )
